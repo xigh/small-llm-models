@@ -1,0 +1,281 @@
+{
+ "about": "Active or effective parameter counts taken from model cards, for models whose survey data can't give them (mixture of experts, Gemma per-layer embeddings). Values in billions. Mixture of experts values come from a curated list checked by hand in the model cards on 13 October 2026; the Gemma 4 values from the model card read on 25 November 2026.",
+ "models": [
+  {
+   "repo": "google/gemma-4-E2B",
+   "b": 2.3,
+   "kind": "effective",
+   "src": "model card (read 25 Nov 2026): 2.3B effective"
+  },
+  {
+   "repo": "google/gemma-4-E2B-it",
+   "b": 2.3,
+   "kind": "effective",
+   "src": "model card (read 25 Nov 2026): 2.3B effective"
+  },
+  {
+   "repo": "google/gemma-4-E4B",
+   "b": 4.5,
+   "kind": "effective",
+   "src": "model card (read 25 Nov 2026): 4.5B effective"
+  },
+  {
+   "repo": "google/gemma-4-E4B-it",
+   "b": 4.5,
+   "kind": "effective",
+   "src": "model card (read 25 Nov 2026): 4.5B effective"
+  },
+  {
+   "repo": "LiquidAI/LFM2-24B-A2B",
+   "b": 2.3,
+   "kind": "active",
+   "src": "model card (checked 13 Oct 2026)"
+  },
+  {
+   "repo": "LiquidAI/LFM2-8B-A1B",
+   "b": 1.5,
+   "kind": "active",
+   "src": "model card (checked 13 Oct 2026)"
+  },
+  {
+   "repo": "LiquidAI/LFM2.5-8B-A1B",
+   "b": 1.5,
+   "kind": "active",
+   "src": "model card (checked 13 Oct 2026)"
+  },
+  {
+   "repo": "LiquidAI/LFM2.5-8B-A1B-Base",
+   "b": 1.5,
+   "kind": "active",
+   "src": "model card (checked 13 Oct 2026)"
+  },
+  {
+   "repo": "allenai/OLMoE-1B-7B-0125",
+   "b": 1,
+   "kind": "active",
+   "src": "model card (checked 13 Oct 2026)"
+  },
+  {
+   "repo": "allenai/OLMoE-1B-7B-0125-Instruct",
+   "b": 1,
+   "kind": "active",
+   "src": "model card (checked 13 Oct 2026)"
+  },
+  {
+   "repo": "arcee-ai/Trinity-Nano-Base",
+   "b": 1,
+   "kind": "active",
+   "src": "model card (checked 13 Oct 2026)"
+  },
+  {
+   "repo": "arcee-ai/Trinity-Nano-Preview",
+   "b": 1,
+   "kind": "active",
+   "src": "model card (checked 13 Oct 2026)"
+  },
+  {
+   "repo": "baidu/ERNIE-4.5-21B-A3B-Base-PT",
+   "b": 3,
+   "kind": "active",
+   "src": "model card (checked 13 Oct 2026)"
+  },
+  {
+   "repo": "baidu/ERNIE-4.5-21B-A3B-PT",
+   "b": 3,
+   "kind": "active",
+   "src": "model card (checked 13 Oct 2026)"
+  },
+  {
+   "repo": "baidu/ERNIE-4.5-21B-A3B-Thinking",
+   "b": 3,
+   "kind": "active",
+   "src": "model card (checked 13 Oct 2026)"
+  },
+  {
+   "repo": "ibm-granite/granite-4.0-h-tiny",
+   "b": 1,
+   "kind": "active",
+   "src": "model card (checked 13 Oct 2026)"
+  },
+  {
+   "repo": "ibm-granite/granite-4.0-h-tiny-base",
+   "b": 1,
+   "kind": "active",
+   "src": "model card (checked 13 Oct 2026)"
+  },
+  {
+   "repo": "ibm-granite/granite-swash-3b-a600m",
+   "b": 0.6,
+   "kind": "active",
+   "src": "model card (checked 13 Oct 2026)"
+  },
+  {
+   "repo": "inclusionAI/LLaDA-MoE-7B-A1B-Base",
+   "b": 1.4,
+   "kind": "active",
+   "src": "model card (checked 13 Oct 2026)"
+  },
+  {
+   "repo": "inclusionAI/LLaDA-MoE-7B-A1B-Instruct",
+   "b": 1.4,
+   "kind": "active",
+   "src": "model card (checked 13 Oct 2026)"
+  },
+  {
+   "repo": "inclusionAI/Ling-Coder-lite",
+   "b": 2.75,
+   "kind": "active",
+   "src": "model card (checked 13 Oct 2026)"
+  },
+  {
+   "repo": "inclusionAI/Ling-Coder-lite-base",
+   "b": 2.75,
+   "kind": "active",
+   "src": "model card (checked 13 Oct 2026)"
+  },
+  {
+   "repo": "inclusionAI/Ling-lite",
+   "b": 2.75,
+   "kind": "active",
+   "src": "model card (checked 13 Oct 2026)"
+  },
+  {
+   "repo": "inclusionAI/Ling-lite-1.5",
+   "b": 2.75,
+   "kind": "active",
+   "src": "model card (checked 13 Oct 2026)"
+  },
+  {
+   "repo": "inclusionAI/Ling-lite-1.5-2506",
+   "b": 2.75,
+   "kind": "active",
+   "src": "model card (checked 13 Oct 2026)"
+  },
+  {
+   "repo": "inclusionAI/Ling-lite-1.5-2507",
+   "b": 2.75,
+   "kind": "active",
+   "src": "model card (checked 13 Oct 2026)"
+  },
+  {
+   "repo": "inclusionAI/Ling-lite-base",
+   "b": 2.75,
+   "kind": "active",
+   "src": "model card (checked 13 Oct 2026)"
+  },
+  {
+   "repo": "inclusionAI/Ling-mini-2.0",
+   "b": 1.4,
+   "kind": "active",
+   "src": "model card (checked 13 Oct 2026)"
+  },
+  {
+   "repo": "inclusionAI/Ling-mini-base-2.0",
+   "b": 1.4,
+   "kind": "active",
+   "src": "model card (checked 13 Oct 2026)"
+  },
+  {
+   "repo": "inclusionAI/Ring-lite",
+   "b": 2.75,
+   "kind": "active",
+   "src": "model card (checked 13 Oct 2026)"
+  },
+  {
+   "repo": "inclusionAI/Ring-lite-2506",
+   "b": 2.75,
+   "kind": "active",
+   "src": "model card (checked 13 Oct 2026)"
+  },
+  {
+   "repo": "inclusionAI/Ring-lite-2507",
+   "b": 2.75,
+   "kind": "active",
+   "src": "model card (checked 13 Oct 2026)"
+  },
+  {
+   "repo": "inclusionAI/Ring-lite-distill-preview",
+   "b": 2.75,
+   "kind": "active",
+   "src": "model card (checked 13 Oct 2026)"
+  },
+  {
+   "repo": "inclusionAI/Ring-lite-linear-preview",
+   "b": 2.75,
+   "kind": "active",
+   "src": "model card (checked 13 Oct 2026)"
+  },
+  {
+   "repo": "inclusionAI/Ring-mini-2.0",
+   "b": 1.4,
+   "kind": "active",
+   "src": "model card (checked 13 Oct 2026)"
+  },
+  {
+   "repo": "inclusionAI/Ring-mini-linear-2.0",
+   "b": 1.4,
+   "kind": "active",
+   "src": "model card (checked 13 Oct 2026)"
+  },
+  {
+   "repo": "microsoft/Phi-mini-MoE-instruct",
+   "b": 2.4,
+   "kind": "active",
+   "src": "model card (checked 13 Oct 2026)"
+  },
+  {
+   "repo": "microsoft/Phi-tiny-MoE-instruct",
+   "b": 1.1,
+   "kind": "active",
+   "src": "model card (checked 13 Oct 2026)"
+  },
+  {
+   "repo": "moonshotai/Kimi-VL-A3B-Instruct",
+   "b": 2.8,
+   "kind": "active",
+   "src": "model card (checked 13 Oct 2026)"
+  },
+  {
+   "repo": "moonshotai/Kimi-VL-A3B-Thinking",
+   "b": 2.8,
+   "kind": "active",
+   "src": "model card (checked 13 Oct 2026)"
+  },
+  {
+   "repo": "moonshotai/Kimi-VL-A3B-Thinking-2506",
+   "b": 2.8,
+   "kind": "active",
+   "src": "model card (checked 13 Oct 2026)"
+  },
+  {
+   "repo": "moonshotai/Moonlight-16B-A3B",
+   "b": 2.81,
+   "kind": "active",
+   "src": "model card (checked 13 Oct 2026)"
+  },
+  {
+   "repo": "moonshotai/Moonlight-16B-A3B-Instruct",
+   "b": 2.81,
+   "kind": "active",
+   "src": "model card (checked 13 Oct 2026)"
+  },
+  {
+   "repo": "openai/gpt-oss-20b",
+   "b": 3.6,
+   "kind": "active",
+   "src": "model card (checked 13 Oct 2026)"
+  },
+  {
+   "repo": "utter-project/EuroMoE-2.6B-A0.6B-2512",
+   "b": 0.6,
+   "kind": "active",
+   "src": "model card (checked 13 Oct 2026)"
+  },
+  {
+   "repo": "utter-project/EuroMoE-2.6B-A0.6B-Instruct-2512",
+   "b": 0.6,
+   "kind": "active",
+   "src": "model card (checked 13 Oct 2026)"
+  }
+ ]
+}
